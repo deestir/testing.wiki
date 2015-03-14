@@ -1,4 +1,4 @@
-# Requirements for Mini Portfolio site
+## Requirements for Mini Portfolio site
 - readme.md
 - Wiki
 - Trouble ticket system with at least 5 tickets submitted over the weeks
@@ -8,7 +8,7 @@
 - Handed in on Github
 - Screenshot in WILD
 
-## Extra requirements?
+### Extra requirements?
 - Domain name and hosting
 - Html5 validator, bad links, and spell checker
 - Must have robots.txt
