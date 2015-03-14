@@ -1,3 +1,3 @@
 Welcome to the mini-portfolio wiki!
 
-This can be used to document changes and stages of development. 
+This is an assignment for IM 415.
