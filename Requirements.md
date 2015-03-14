@@ -8,7 +8,7 @@
 - Handed in on Github
 - Screenshot in WILD
 
-Extra requirements?
+## Extra requirements?
 - Domain name and hosting
 - Html5 validator, bad links, and spell checker
 - Must have robots.txt
